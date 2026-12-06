@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="theem.css" />
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="profile">
+                <img src="images/img1.jpeg" alt="profile" width="200" height="200" />
+            </div>
+
+            <div class="info">
+                <h1 class="name">Omaima Developer</h1><br>
+                <p class="position">Frontend Developer</p><br>
+                <p class="description">Passionate about building modern, responsive, and user-friendly web applications
+                    using Angular, React, and TypeScript.</p><br>
+                <button class="btn">View projects </button>
+                <button class="btn">Download CV</button><br>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/omaima-alabri-b605443a3/"><img src="images/img2.jpg" width="45" height="45" /></a>
+                    <a href="https://mail.google.com/mail/u/0/#inbox"><img src="images/img3.jpg" width="50" height="50" /></a>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="section-title">Development Snapshot</h2>
+            <small class="journey2">A quick look at my learning and activity</small>
+            <div class="stats">
+                <div>
+                    <h2>50k+</h2>
+                    <p>Lines of Code</p>
+                    <small>across all projects</small>
+                </div>
+                <div>
+                    <h2>800+</h2>
+                    <p>Hours Learning</p>
+                    <small>and still counting</small>
+                </div>
+                <div>
+                    <h2>120+</h2>
+                    <p>Git Commits</p>
+                    <small>this year</small>
+                </div>
+                <div>
+                    <h2>25+</h2>
+                    <p>UI Components</p>
+                    <small>built from scratch</small>
+                </div>
+            </div>
+            <div class="container">
+                <div class="card-journey">
+                    <p class="journey">RECENT JOURNEY</p>
+
+                    <ul class="timeline">
+                        <li class="timeline">
+                            <div class="timeline-title">Built a fully responsive portfolio website</div>
+                            <div class="timeline-date">May 2025</div>
+                        </li>
+                        <li class="timeline">
+                            <div class="timeline-title">Learned Angular component architecture &amp; signals</div>
+                            <div class="timeline-date">Apr 2025</div>
+                        </li>
+                        <li class="timeline">
+                            <div class="timeline-title">Started using Git &amp; GitHub for version control</div>
+                            <div class="timeline-date">Mar 2025</div>
+                        </li>
+                        <li class="timeline">
+                            <div class="timeline-title">Created reusable UI component library</div>
+                            <div class="timeline-date">Feb 2025</div>
+                        </li>
+                        <li class="timeline">
+                            <div class="timeline-title">Exploring AI-assisted development workflows</div>
+                            <div class="timeline-date">Ongoing</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="img5">
+                    <img src="images/img5.png" height="400px" width="100%" />
+
+                </div>
+
+            </div>
+            <div class="box-container">
+                <div class="box"><p>15+ Projects Built</p></div>
+                <div class="box"><p>6+ Months with Angular & React</p></div>
+                <div class="box"><p>Daily AI-Assisted Dev</p></div>
+                <div class="box"><p>>-Open to Opportunities</p></div>
+            </div>
+
+            
+        </section>
+        <section>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-description">A collection of my recent work and learning projects</p>
+            <div id="projects" class="grid"></div>
+
+        </section>
+        <template id="project-card">
+    <div class="card">
+      <div class="banner">
+        <span class="icon"></span>
+      </div>
+      <div class="content">
+        <h3></h3>
+        <p class="description"></p>
+        <div class="tags"></div>
+        <p class="highlight"></p>
+        <div class="links">
+          <a class="code">Code</a>
+          <a class="demo">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </template>
+<section class="experience-section">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="line">
+      
+      <div class="timeline-item theme-purple">
+        <div class="timeline-marker" >
+          <span class="marker-dot"></span>
+          <span class="marker-line"></span>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-title">Currently Looking For</h3>
+              <p class="exp-subtitle">
+                <i class="ri-focus-2-line"></i>
+                <span>Junior Frontend Developer Position</span>
+              </p>
+            </div>
+          </div>
+
+          <ul class="exp-list">
+            <li>Open to internships and junior developer opportunities</li>
+            <li>Interested in product-focused teams and modern tech stacks</li>
+            <li>Motivated to grow as a frontend engineer and contribute to real projects</li>
+            <li>Eager to learn from experienced developers and collaborate with teams</li>
+          </ul>
+        </div>
+      </div>
+
+      
+      <div class="timeline-item theme-blue">
+        <div class="timeline-marker" >
+          <span class="marker-dot"></span>
+          <span class="marker-line"></span>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-title">Introduct Academy</h3>
+              <p class="exp-subtitle">
+                <i class="ri-briefcase-line" ></i>
+                <span>Frontend Development Program</span>
+              </p>
+            </div>
+
+            <div class="exp-meta">
+              <span>
+                <i class="ri-calendar-line" ></i>
+                2026 — Present
+              </span>
+              <span>
+                <i class="ri-map-pin-line" ></i>
+                Remote
+              </span>
+            </div>
+          </div>
+
+          <ul class="exp-list">
+            <li>Building responsive frontend applications with modern frameworks</li>
+            <li>Learning Angular, TypeScript, REST APIs, and Git workflows</li>
+            <li>Creating portfolio-ready projects with real-world applications</li>
+            <li>Working with modern frontend tooling and best practices</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="skills-section">
+    <h1 class="section-title">Skills &amp; Technologies</h1>
+
+    <div class="skills-grid">
+     
+      <div class="skill-card card-frontend">
+        <h2>Frontend</h2>
+        <ul class="skill-list">
+          <li>Angular</li>
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+
+      
+      <div class="skill-card card-styling">
+        <h2>Styling</h2>
+        <ul class="skill-list">
+          <li>SCSS</li>
+          <li>CSS</li>
+          <li>Tailwind</li>
+        </ul>
+      </div>
+
+     
+      <div class="skill-card card-tools">
+        <h2>Tools</h2>
+        <ul class="skill-list">
+          <li>Git</li>
+          <li>Figma</li>
+          <li>REST APIs</li>
+        </ul>
+      </div>
+
+     
+      <div class="skill-card card-ai">
+        <h2>AI &amp; Productivity</h2>
+        <ul class="skill-list">
+          <li>ChatGPT</li>
+          <li>Claude</li>
+          <li>AI-assisted development</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="learning-banner">
+      Constantly learning and exploring new technologies to expand my skill set
+    </div>
+  </section>
+  <section class="education-section">
+    <h1 class="section-title">Education</h1>
+
+    <div class="education-list">
+      
+      <article class="edu-card">
+        <div class="icon-box" >🎓</div>
+        <div class="edu-content">
+          <div class="edu-header">
+            <h2>Introduct Academy</h2>
+            <span class="edu-date">
+              <i class="ri-calendar-line" ></i>
+              2026
+            </span>
+          </div>
+          <div class="edu-program">
+            <i class="ri-graduation-cap-line" ></i>
+            <span>Frontend Development Program</span>
+          </div>
+          <p class="edu-description">
+            Intensive frontend development bootcamp focusing on modern web technologies
+          </p>
+        </div>
+      </article>
+
+     
+      <article class="edu-card">
+        <div class="icon-box" >🎯</div>
+        <div class="edu-content">
+          <div class="edu-header">
+            <h2>University of Technology and applied sciences</h2>
+            <span class="edu-date">
+              <i class="ri-calendar-line" ></i>
+              2025 — Present
+            </span>
+          </div>
+          <div class="edu-program">
+            <i class="ri-graduation-cap-line" ></i>
+            <span>Software Engineering</span>
+          </div>
+          <p class="edu-description">
+            Studying fundamentals of computer science and software engineering
+          </p>
+        </div>
+      </article>
+
+      
+      <article class="edu-card">
+        <div class="icon-box" >📚</div>
+        <div class="edu-content">
+          <div class="edu-header">
+            <h2>Online Learning Platforms</h2>
+            <span class="edu-date">
+              <i class="ri-calendar-line" ></i>
+              2025 — Present
+            </span>
+          </div>
+          <div class="edu-program">
+            <i class="ri-graduation-cap-line" ></i>
+            <span>Certifications &amp; Courses</span>
+          </div>
+          <p class="edu-description">
+            Completed courses in React, TypeScript, and Modern Web Development
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="connect-container">
+    <h1 class="connect-title">Let's Connect</h1>
+    <p class="connect-subtitle">Available for junior frontend opportunities</p>
+    <p class="connect-note">Feel free to reach out through any of these platforms</p>
+
+    <div class="social-grid">
+      
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-card">
+        <div class="icon-circle">
+          <i class="ri-github-line" >&#x2709;</i>
+        </div>
+        <span class="social-platform">GitHub</span>
+        <span class="social-handle">@omaimaalabri</span>
+      </a>
+
+      
+      <a href="https://www.linkedin.com/in/omaima-alabri-b605443a3/" target="_blank" rel="noopener noreferrer" class="social-card">
+        <div class="icon-circle">
+          <i class="ri-linkedin-fill">&#xf08c;</i>
+        </div>
+        <span class="social-platform">LinkedIn</span>
+        <span class="social-handle">Omaima Developer</span>
+      </a>
+
+      
+      <a href="mailto:omaimaalabri201@gmail.com" class="social-card">
+        <div class="icon-circle">
+          <i class="ri-mail-line" >&#9993;</i>
+        </div>
+        <span class="social-platform">Email</span>
+        <span class="social-handle">omaimaalabri201@gmail.com</span>
+      </a>
+
+      
+      <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="social-card">
+        <div class="icon-circle">
+          <i class="ri-whatsapp-line" >&#xf08c;</i>
+        </div>
+        <span class="social-platform">WhatsApp</span>
+        <span class="social-handle">+968 99999999</span>
+      </a>
+    </div>
+
+    <hr class="footer-divider" />
+
+    <footer>
+      <p class="copyright">&copy; 2026 Jane Developer</p>
+      <p class="footer-tagline">Open to learning, growing, and contributing to amazing projects</p>
+    </footer>
+  </section>
+    </main>
+<script src="script.js"></script>
+</body>
+
+</html>
