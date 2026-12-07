@@ -5,12 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CV</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="reset.css" />  
+    <link rel="stylesheet" href="style.css" />  
     <link rel="stylesheet" href="theem.css" />
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
 </head>
 
 <body>
+  <main>
     <header>
         <div class="header">
             <div class="profile">
@@ -22,11 +24,19 @@
                 <p class="position">Frontend Developer</p><br>
                 <p class="description">Passionate about building modern, responsive, and user-friendly web applications
                     using Angular, React, and TypeScript.</p><br>
-                <button class="btn">View projects </button>
-                <button class="btn">Download CV</button><br>
+                <a href="#projects" class="btn">View projects</a>
+                <a href="Omaima Al-Abri  - CV (1).pdf" download="Omaima-CV.pdf" class="btn">Download CV</a>
                 <div class="social-icons">
-                    <a href="https://www.linkedin.com/in/omaima-alabri-b605443a3/"><img src="images/img2.jpg" width="45" height="45" /></a>
-                    <a href="https://mail.google.com/mail/u/0/#inbox"><img src="images/img3.jpg" width="50" height="50" /></a>
+                  <a href="https://github.com/omaimaalabri"><div class="icon-circle">
+          <i class="ri-github-fill"></i>
+        </div></a>
+                    <a href="https://www.linkedin.com/in/omaima-alabri-b605443a3/"><div class="icon-circle">
+          <i class="ri-linkedin-fill"></i>
+        </div></a>
+                    <a href="https://mail.google.com/mail/u/0/#inbox">
+                      <div class="icon-circle">
+          <i class="ri-mail-line" ></i>
+        </div></a>
 
                 </div>
 
@@ -34,10 +44,18 @@
         </div>
     </header>
 
-    <main>
+    
         <section>
+          <div class="section-2">
+            <div>
             <h2 class="section-title">Development Snapshot</h2>
             <small class="journey2">A quick look at my learning and activity</small>
+            </div>
+            <div class="green-butt">
+
+            <div class="green-cer"></div><p >actively building</p>
+            </div>
+            </div>
             <div class="stats">
                 <div>
                     <h2>50k+</h2>
@@ -64,7 +82,7 @@
                 <div class="card-journey">
                     <p class="journey">RECENT JOURNEY</p>
 
-                    <ul class="timeline">
+                    <ul class="timelinea">
                         <li class="timeline">
                             <div class="timeline-title">Built a fully responsive portfolio website</div>
                             <div class="timeline-date">May 2025</div>
@@ -88,7 +106,7 @@
                     </ul>
                 </div>
                 <div class="img5">
-                    <img src="images/img5.png" height="400px" width="100%" />
+                    <img src="images/img5.png" height=auto width=auto />
 
                 </div>
 
@@ -99,7 +117,6 @@
                 <div class="box"><p>Daily AI-Assisted Dev</p></div>
                 <div class="box"><p>>-Open to Opportunities</p></div>
             </div>
-
             
         </section>
         <section>
@@ -126,75 +143,43 @@
     </div>
   </template>
 <section class="experience-section">
-    <h2 class="section-title">Experience</h2>
+  <h2 class="section-title">Experience</h2>
+  <div class="experience-timeline" id="experience"></div>
 
-    <div class="line">
-      
-      <div class="timeline-item theme-purple">
-        <div class="timeline-marker" >
-          <span class="marker-dot"></span>
-          <span class="marker-line"></span>
-        </div>
-
-        <div class="exp-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-title">Currently Looking For</h3>
-              <p class="exp-subtitle">
-                <i class="ri-focus-2-line"></i>
-                <span>Junior Frontend Developer Position</span>
-              </p>
-            </div>
-          </div>
-
-          <ul class="exp-list">
-            <li>Open to internships and junior developer opportunities</li>
-            <li>Interested in product-focused teams and modern tech stacks</li>
-            <li>Motivated to grow as a frontend engineer and contribute to real projects</li>
-            <li>Eager to learn from experienced developers and collaborate with teams</li>
-          </ul>
-        </div>
+  <template id="experience-card">
+    <div class="timeline-item">
+      <div class="timeline-marker">
+        <span class="marker-dot"></span>
+        <span class="marker-line"></span>
       </div>
 
-      
-      <div class="timeline-item theme-blue">
-        <div class="timeline-marker" >
-          <span class="marker-dot"></span>
-          <span class="marker-line"></span>
-        </div>
-
-        <div class="exp-card">
-          <div class="exp-header">
-            <div>
-              <h3 class="exp-title">Introduct Academy</h3>
-              <p class="exp-subtitle">
-                <i class="ri-briefcase-line" ></i>
-                <span>Frontend Development Program</span>
-              </p>
-            </div>
-
-            <div class="exp-meta">
-              <span>
-                <i class="ri-calendar-line" ></i>
-                2026 — Present
-              </span>
-              <span>
-                <i class="ri-map-pin-line" ></i>
-                Remote
-              </span>
-            </div>
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-title"></h3>
+            <p class="exp-subtitle">
+              <i class="subtitle-icon"></i>
+              <span class="subtitle-text"></span>
+            </p>
           </div>
 
-          <ul class="exp-list">
-            <li>Building responsive frontend applications with modern frameworks</li>
-            <li>Learning Angular, TypeScript, REST APIs, and Git workflows</li>
-            <li>Creating portfolio-ready projects with real-world applications</li>
-            <li>Working with modern frontend tooling and best practices</li>
-          </ul>
+          <div class="exp-meta">
+            <span class="meta-date">
+              <i class="ri-calendar-line"></i>
+              <span class="date-text"></span>
+            </span>
+            <span class="meta-location">
+              <i class="ri-map-pin-line"></i>
+              <span class="location-text"></span>
+            </span>
+          </div>
         </div>
+
+        <ul class="exp-list"></ul>
       </div>
     </div>
-  </section>
+  </template>
+</section>
 <section class="skills-section">
     <h1 class="section-title">Skills &amp; Technologies</h1>
 
@@ -322,7 +307,7 @@
       
       <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-card">
         <div class="icon-circle">
-          <i class="ri-github-line" >&#x2709;</i>
+          <i class="ri-github-line" ></i>
         </div>
         <span class="social-platform">GitHub</span>
         <span class="social-handle">@omaimaalabri</span>
@@ -331,7 +316,7 @@
       
       <a href="https://www.linkedin.com/in/omaima-alabri-b605443a3/" target="_blank" rel="noopener noreferrer" class="social-card">
         <div class="icon-circle">
-          <i class="ri-linkedin-fill">&#xf08c;</i>
+          <i class="ri-linkedin-fill"></i>
         </div>
         <span class="social-platform">LinkedIn</span>
         <span class="social-handle">Omaima Developer</span>
@@ -340,7 +325,7 @@
       
       <a href="mailto:omaimaalabri201@gmail.com" class="social-card">
         <div class="icon-circle">
-          <i class="ri-mail-line" >&#9993;</i>
+          <i class="ri-mail-line" ></i>
         </div>
         <span class="social-platform">Email</span>
         <span class="social-handle">omaimaalabri201@gmail.com</span>
@@ -349,7 +334,7 @@
       
       <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="social-card">
         <div class="icon-circle">
-          <i class="ri-whatsapp-line" >&#xf08c;</i>
+          <i class="ri-whatsapp-line" ></i>
         </div>
         <span class="social-platform">WhatsApp</span>
         <span class="social-handle">+968 99999999</span>
@@ -365,6 +350,7 @@
   </section>
     </main>
 <script src="script.js"></script>
+<script src="experience.js"></script>
 </body>
 
 </html>
